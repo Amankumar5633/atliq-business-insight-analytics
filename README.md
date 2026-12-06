@@ -64,4 +64,4 @@ MySQL, SQL (CTEs, window functions), Excel, Chart.js, GitHub Pages.
 
 Dataset and challenge by [Codebasics](https://codebasics.io). The company is fictional; all figures are for practice and portfolio purposes.
 
-**Author:** your name · [LinkedIn](https://www.linkedin.com/) (edit this line)
+**Author:** your name · [LinkedIn](https://www.linkedin.com/in/aman-kumar-maurya-7870b9257/) (edit this line)
