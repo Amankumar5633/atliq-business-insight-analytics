@@ -1,3 +1,7 @@
+<img width="944" height="371" alt="image" src="https://github.com/user-attachments/assets/78a20678-acd9-43ae-93c9-aff1d667de6d" />
+
+
+
 # AtliQ Hardware: Business Insights 360
 
 **Live dashboard:** https://amankumar5633.github.io/atliq-business-insight-analytics/
