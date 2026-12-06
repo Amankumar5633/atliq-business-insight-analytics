@@ -1,2 +1,2 @@
 *.sql linguist-detectable=true
-index.html linguist-detectable=true
+index.html linguist-detectable=false
