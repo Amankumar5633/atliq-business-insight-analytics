@@ -1,0 +1,6 @@
+fiscal_year,net_sales_m,gross_margin_m,ads_promotions_m,other_opex_m,net_profit_m,net_profit_pct,net_sales_without_opex_m
+2018,29.1,11.2,5.1,7.1,-0.9,-3.3,NULL
+2019,111.4,47.3,19,24.4,3.8,3.4,NULL
+2020,268,102.7,47.2,54.5,1,0.4,NULL
+2021,823.8,310.7,181.3,174,-44.6,-5.4,NULL
+2022,1642.9,641.1,514.3,337.9,-211.2,-12.9,NULL

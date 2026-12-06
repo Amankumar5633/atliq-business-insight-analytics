@@ -1,0 +1,16 @@
+division,platform,channel,net_sales_m,share_pct,gm_pct,pre_disc_pct,post_disc_pct
+"P & A","Brick & Mortar",Retailer,216.7,26.3,36.7,24.7,35.3
+PC,"Brick & Mortar",Retailer,164.5,20.0,36.6,24.7,35.3
+"P & A",E-Commerce,Retailer,79.1,9.6,35.9,24.9,35.9
+PC,E-Commerce,Retailer,60.2,7.3,35.8,24.9,35.9
+"N & S","Brick & Mortar",Retailer,52.3,6.4,37.0,24.7,35.3
+"P & A","Brick & Mortar",Distributor,45.9,5.6,37.4,26.4,33.3
+PC,"Brick & Mortar",Distributor,35.3,4.3,37.3,26.4,33.2
+"P & A",E-Commerce,Direct,35.1,4.3,38.8,22.5,35.1
+"P & A","Brick & Mortar",Direct,34.5,4.2,47.6,8.3,35.9
+PC,E-Commerce,Direct,26.7,3.2,38.6,22.4,35.2
+PC,"Brick & Mortar",Direct,26.3,3.2,47.5,8.3,35.9
+"N & S",E-Commerce,Retailer,19.2,2.3,36.2,24.9,35.9
+"N & S","Brick & Mortar",Distributor,11.2,1.4,37.7,26.5,33.2
+"N & S",E-Commerce,Direct,8.5,1.0,38.9,22.4,35.3
+"N & S","Brick & Mortar",Direct,8.3,1.0,47.8,8.3,35.9

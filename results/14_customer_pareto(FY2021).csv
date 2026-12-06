@@ -1,0 +1,26 @@
+rnk,customer,market,net_sales_m,share_pct,cum_share_pct
+1,Sage,"South Korea",22.85,2.77,2.8
+2,Leader,"South Korea",22.38,2.72,5.5
+3,Neptune,China,20.14,2.44,7.9
+4,Amazon,India,19.07,2.31,10.2
+5,Synthetic,Philiphines,14.13,1.72,12.0
+6,"AltiQ Exclusive",India,13.21,1.60,13.6
+7,Flipkart,India,12.96,1.57,15.1
+8,Novus,Philiphines,12.91,1.57,16.7
+9,Electricalsocity,India,12.31,1.49,18.2
+10,Amazon,USA,11.9,1.44,19.6
+11,Propel,India,11.86,1.44,21.1
+12,Expression,India,11.55,1.40,22.5
+13,"Atliq e Store",India,11.33,1.38,23.9
+14,Girias,India,11.3,1.37,25.2
+15,"Vijay Sales",India,11.27,1.37,26.6
+16,Ebay,India,11.14,1.35,28.0
+17,"Reliance Digital",India,11.1,1.35,29.3
+18,Electricalslytical,India,11.08,1.34,30.6
+19,Amazon,India,10.94,1.33,32.0
+20,"Atliq Exclusive",India,10.77,1.31,33.3
+21,Lotus,India,10.53,1.28,34.6
+22,Flipkart,USA,10.35,1.26,35.8
+23,Ezone,India,10.3,1.25,37.1
+24,"AltiQ Exclusive",USA,10.15,1.23,38.3
+25,Viveks,India,10.09,1.22,39.5

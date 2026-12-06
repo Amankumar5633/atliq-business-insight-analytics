@@ -1,0 +1,15 @@
+division,category,actual_units,forecast_units,bias_pct,wape_pct,accuracy_pct
+"N & S","External Solid State Drives",5314344,6651146,25.2,67.4,32.6
+"P & A",Processors,1385132,1666781,20.3,66.4,33.6
+"P & A",Batteries,656101,771064,17.5,65.0,35.0
+"P & A",Mouse,17553945,19693371,12.2,62.7,37.3
+"N & S","Wi fi extender",2553038,2780094,8.9,61.4,38.6
+"N & S","USB Flash Drives",2735942,2906796,6.2,60.2,39.8
+PC,"Business Laptop",408207,485621,19.0,57.8,42.2
+PC,"Gaming Laptop",258357,303985,17.7,57.6,42.4
+"P & A","Graphic Card",2292461,2129994,-7.1,56.1,43.9
+"P & A",Keyboard,14154235,9766663,-31.0,55.1,44.9
+"P & A",MotherBoard,1065275,851361,-20.1,55.1,44.9
+PC,"Personal Desktop",32516,29441,-9.5,54.8,45.2
+"P & A","Internal HDD",980086,756624,-22.8,54.6,45.4
+PC,"Personal Laptop",774943,619927,-20.0,48.9,51.1
